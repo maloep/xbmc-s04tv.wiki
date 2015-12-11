@@ -1,3 +1,5 @@
+[Deutsche Version](german)
+
 **XBMC** is an award-winning free and open source (GPL) software media player and entertainment hub for digital media. XBMC is available for Linux, OSX, Windows, iOS and Android. If you don't know XBMC check out [xbmc.org](http://www.xbmc.org) for more information.
 
 **S04tv** is the online video portal of german soccer team FC Schalke 04. It provides all matches of S04 re-Live: full-length video of a match is available 15 minutes after the match has ended. Additionally you can view highlights of all games (including tryouts), interviews and other specials.
